@@ -9,6 +9,7 @@ Plain, non-technical language explaining how to *use* the module — what a feat
 **A manual page gets written or updated at exactly one moment: when the author confirms a feature is actually working**, live, in Foundry — not when code is written, not when an issue is closed on a guess. This is the same rule as everything else in this project: only the author can confirm something has gone from coded to actually working, and the manual should only ever describe what's real.
 
 - [Roof & Foliage Hover-Fade](Roof-and-Foliage-Hover-Fade) — mouse over a roof or a tree/bush to fade it out of the way.
+- [Copy Effect Settings](Copy-Effect-Settings) — one click copies an effect's whole tuned setup to your clipboard as text.
 
 ## 🏗️ Architecture Reference — for maintainers
 
