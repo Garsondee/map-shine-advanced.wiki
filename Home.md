@@ -10,6 +10,7 @@ Plain, non-technical language explaining how to *use* the module — what a feat
 
 - [Roof & Foliage Hover-Fade](Roof-and-Foliage-Hover-Fade) — mouse over a roof or a tree/bush to fade it out of the way.
 - [Copy Effect Settings](Copy-Effect-Settings) — one click copies an effect's whole tuned setup to your clipboard as text.
+- [Precise Slider Adjustment](Precise-Slider-Adjustment) — drag a slider's handle (or hold Shift) to nudge a value in fine steps instead of typing it by hand.
 
 ## 🏗️ Architecture Reference — for maintainers
 
