@@ -18,4 +18,4 @@ Genuinely enduring rationale — "why is this built this way" — worth consulti
 
 ## Status
 
-This wiki replaces `docs/holy/` and (eventually) most of `docs/planning/` in this repo. Those directories are being retired — their still-open content is being migrated into GitHub issues first, and only what survives that pass as genuine long-term reference lands in the Architecture Reference section. That migration is in progress as of 2026-09-01.
+The `docs/` folder was removed from this repo on 2026-09-01 (`f9e24835` and `4fbaf929`). Its still-open content was moving into GitHub issues at that point, and the design documents themselves are now history only. Recover one with `git show 4fbaf929^:docs/planning/<name>` (or `f9e24835^:docs/holy/<name>`). New long-term reference pages belong in the Architecture Reference section.

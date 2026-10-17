@@ -10,7 +10,7 @@ Some sliders cover a huge range on purpose, so you can find the right ballpark f
 
 You have two options, and they do the exact same thing:
 
-- **Drag the handle.** Every slider has a small line sitting right next to it — a thin vertical bar beside a normal horizontal slider, a thin horizontal bar beside a vertical fader. Click and drag that line directly; no keyboard needed.
+- **Drag the handle.** A normal horizontal slider has a small line sitting right next to it, a thin vertical bar. Click and drag that line directly; no keyboard needed. A vertical fader has no separate grip: drag its value readout up or down instead, like a scrubby number.
 - **Hold Shift and drag the slider itself.** Same fine adjustment, without moving your hand to the handle.
 
 Either way, the value creeps smoothly from wherever it already was, instead of jumping to wherever you clicked — so you can nudge it in either direction without losing your place.

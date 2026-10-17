@@ -27,5 +27,5 @@ The ground shadow a tree or bush casts is a separate thing and never fades, hove
 ## Not yet built
 
 - Actually seeing through a roof based on where a token can see (Vision's full behavior) — currently falls back to acting like Fade.
-- Region-based reveal (Surface mode) — no support for Foundry Regions exists in this module yet.
+- Region-based reveal (Surface mode) — the module reads Foundry Regions for darkness, but the Surface reveal itself is not built yet.
 - Foliage painted directly as a floor's own background art (rather than a separate `_Tree`/`_Bush` layer) doesn't hover-fade yet.
